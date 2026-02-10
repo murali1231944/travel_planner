@@ -1,0 +1,15 @@
+flask
+flask-sqlalchemy
+flask-login
+flask-cors
+pydantic
+pandas
+numpy
+celery
+redis
+k-means-constrained
+pulp
+openpyxl
+requests
+werkzeug
+python-dotenv
